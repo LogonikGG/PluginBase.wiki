@@ -12,7 +12,8 @@ It is a set of utilities that helps you avoid repeating the same infrastructure 
 Start here:
 * [Custom Interact Items](wiki/Custom-Interact-Item) — create items with real behavior instead of checking lore and names
 * [Load Save data](wiki/LoadSaver) — saving and loading plugin data
-* [Service Locator](../../PluginBase?tab=readme-ov-file#services-system--servicelocator) — core feature for avoiding a lot of boilerplate code
+* [How to usage project](https://github.com/LogonikGG/PluginBase?tab=readme-ov-file#usage-example)
+* [Service Locator](https://github.com/LogonikGG/PluginBase?tab=readme-ov-file) — core feature for avoiding a lot of boilerplate code
 ---
 
 ## Important note
