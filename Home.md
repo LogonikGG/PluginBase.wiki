@@ -13,7 +13,7 @@ Start here:
 * [Custom Interact Items](wiki/Custom-Interact-Item) — create items with real behavior instead of checking lore and names
 * [Load Save data](wiki/LoadSaver) — saving and loading plugin data
 * [How to usage project](https://github.com/LogonikGG/PluginBase?tab=readme-ov-file#usage-example)
-* [Service Locator](https://github.com/LogonikGG/PluginBase?tab=readme-ov-file) — core feature for avoiding a lot of boilerplate code
+* [Service Locator](https://github.com/LogonikGG/PluginBase?tab=readme-ov-file#infrastructure-feature) — core feature for avoiding a lot of boilerplate code
 ---
 
 ## Important note
